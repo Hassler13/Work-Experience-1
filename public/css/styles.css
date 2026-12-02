@@ -815,36 +815,12 @@ img {
     width: 100%;
   }
 
-  h1 {
-    font-size: 40px;
-  }
-
-  h2 {
-    font-size: 30px;
-  }
-
-  .section {
-    padding: 64px 0;
-  }
-
   .hero-inner {
     display: flex;
     flex-direction: column-reverse;
   }
 
-  .feature-row {
-    grid-template-columns: 1fr;
-    gap: 32px;
-    margin-bottom: 64px;
-  }
 
-  .feature-row--reverse .feature-media {
-    order: 0;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
 }
 
 @media (max-width: 600px) {
