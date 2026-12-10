@@ -813,10 +813,7 @@ img {
 }
 
 @media (max-width: 950px) {
-  .playbook-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
+  
   .site-header--home .nav-links {
     display: flex;
     flex-wrap: wrap;
@@ -840,11 +837,6 @@ img {
 }
 
 @media (max-width: 600px) {
-    
-  .playbook-grid {
-    display: flex;
-    flex-wrap: wrap;
-  }
 
   .site-header--home .nav-links{
     display: flex;
