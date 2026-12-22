@@ -1,6 +1,9 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
 
+const formLoadedAt = Date.now();
+document.getElementById('formLoadedAt').value = formLoadedAt;
+
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
@@ -12,7 +15,7 @@ form.addEventListener('submit', async (event) => {
   const data = Object.fromEntries(new FormData(form));
 
   try {
-    const response = await fetch('/contact', {
+    const response = await fetch('http://localhost:3000/contact', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data),
