@@ -20,7 +20,6 @@ app.post('/contact', (req, res) => {
   const formLoadedAt = Number(req.body.formLoadedAt);
   const elapsedTime = Date.now() - formLoadedAt;
 
-  console.log(`Time before submission: ${(elapsedTime / 1000).toFixed(2)} seconds`);
   
   if (!Number.isFinite(formLoadedAt) || formLoadedAt <= 0 || elapsedTime < 3000) {
   return res.json({ ok: true });
