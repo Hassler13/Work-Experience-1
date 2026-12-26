@@ -46,6 +46,13 @@
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" required></textarea>
 
+           <div class="honey_pot" aria-hidden="true">
+            <label for="honey_pot">Leave this field empty</label>
+            <input type="text" id="honey_pot" name="honey_pot" autocomplete="off" tabindex="-1">
+           </div>
+
+           <input id="formLoadedAt" name="formLoadedAt" type="hidden">
+
           <button class="btn" type="submit">Send message</button>
           <p class="form-status" id="form-status" role="status"></p>
         </form>
